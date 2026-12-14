@@ -1,92 +1,71 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,100:2F88FF&height=200&section=header&text=Joeal%20John&fontSize=42&fontColor=ffffff&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Joeal%20John&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Computer%20Science%20Undergraduate&descSize=18&descAlignY=58" alt="Joeal John, Full-Stack Developer" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&height=60&lines=Hi+there%2C+I'm+Joeal+%F0%9F%91%8B;Full-Stack+Developer;System+Design+Enthusiast;Open-Source+Enthusiast" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1200&color=2F88FF&center=true&vCenter=true&width=600&lines=Building+scalable+web+applications;Exploring+system+design;Open+to+open-source+collaboration" alt="Building scalable web applications" />
 
-<p><b>Curious and driven developer building real-world, scalable systems.</b></p>
+<br/>
 
-<a href="https://discord.gg/its_joeal">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
-</a>
-<a href="https://instagram.com/its_joeal_">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/joeal-john-3a992732b/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joeal-john-3a992732b/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/its_joeal_)
+![Discord](https://img.shields.io/badge/Discord-its__joeal-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 
 </div>
 
----
+## 👨‍💻 About Me
 
-## 🧐 About Me
+I'm a computer science undergraduate from Kerala, India, specializing in data science and web development. I enjoy turning ideas into practical applications, with attention to performance and clean architecture.
 
-- 🔭 Working on **full-stack & system-oriented projects**
-- 🧠 Interested in **system design, performance & clean architecture**
-- 🤝 Open to **open-source & collaborative projects**
-- 🌱 Learning **design patterns & advanced tooling**
-- ⚡ Fun fact: I enjoy **learning new languages**
+| | |
+|---|---|
+| 🔭 **Working on** | Full-stack and system-oriented projects |
+| 🧠 **Interested in** | System design, performance, clean architecture |
+| 🌱 **Learning** | Design patterns and advanced tooling |
+| 🤝 **Open to** | Open-source and collaborative projects |
+| ⚡ **Fun fact** | I enjoy learning new programming languages |
 
----
+## 🚀 Featured Project
 
-## 💻 Tech Stack
+### 🔐 SecureCrypt
+
+A mobile-first web app for secure text encryption and decryption.
+
+- AES-256-GCM encryption with PBKDF2 key derivation, performed server-side
+- Anonymous usage statistics stored in SQLite
+- One-click copy, loading states and toast notifications
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2F88FF?style=for-the-badge&logo=vercel&logoColor=white)](https://text-encrypt-decrypt.vercel.app)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joealjohn/Txtcrypt)
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/Swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Azure-0072C6?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+| Area | Technologies |
+|:---:|:---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,kotlin,swift,dart,js,ts" alt="C, C++, C#, Java, Kotlin, Swift, Dart, JavaScript, TypeScript" /> |
+| **Web** | <img src="https://skillicons.dev/icons?i=html,css,nextjs,tailwind" alt="HTML, CSS, Next.js, Tailwind CSS" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis" alt="MySQL, PostgreSQL, SQLite, Redis" /> |
+| **Cloud & Services** | <img src="https://skillicons.dev/icons?i=aws,azure,gcp,firebase,supabase,cloudflare" alt="AWS, Azure, Google Cloud, Firebase, Supabase, Cloudflare" /> |
 
 </div>
-
----
 
 ## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=joealjohn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joealjohn&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=joealjohn&theme=tokyonight&hide_border=true" />
+<img src="https://nirzak-streak-stats.vercel.app/?user=joealjohn&theme=tokyonight&hide_border=true" alt="GitHub streak statistics" />
 
 </div>
-
----
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Elanza-48/Elanza-48/main/resources/img/github-contribution-grid-snake.svg" />
-</p>
 
 ---
 
 <div align="center">
 
-### ⭐ If you like my work, consider starring my repositories  
-Let’s build something meaningful together.
+**⭐ If you like my work, consider starring my repositories.**
+
+Let's build something meaningful together.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" alt="" />
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F88FF,100:00E5FF&height=120&section=footer" />
